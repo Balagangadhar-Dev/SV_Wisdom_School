@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 560" width="512" height="560" role="img" aria-label="Saraswati Vishwa Wisdom School Crest Logo">
+  <defs>
+    <!-- Shield Outer Drop Shadow -->
+    <filter id="crestShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#041024" flood-opacity="0.38"/>
+    </filter>
+
+    <!-- Soft Inner Element Shadow -->
+    <filter id="elemShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#020c1c" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Subtle Golden Glow Behind Book -->
+    <radialGradient id="bookGlow" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#ffd966" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#e8b226" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0a2d60" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Royal Navy Shield Interior -->
+    <radialGradient id="navyField" cx="50%" cy="28%" r="72%" fx="50%" fy="20%">
+      <stop offset="0%" stop-color="#195299"/>
+      <stop offset="45%" stop-color="#0e3770"/>
+      <stop offset="82%" stop-color="#08234c"/>
+      <stop offset="100%" stop-color="#051735"/>
+    </radialGradient>
+
+    <!-- Lustrous Outer Gold Frame Gradient -->
+    <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4b8"/>
+      <stop offset="18%" stop-color="#f6cc4c"/>
+      <stop offset="38%" stop-color="#d49818"/>
+      <stop offset="55%" stop-color="#fff0a6"/>
+      <stop offset="74%" stop-color="#c98910"/>
+      <stop offset="90%" stop-color="#8c5805"/>
+      <stop offset="100%" stop-color="#e8b838"/>
+    </linearGradient>
+
+    <!-- Inner Bevel Highlight Gold -->
+    <linearGradient id="goldBevel" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5604"/>
+      <stop offset="30%" stop-color="#e3ad24"/>
+      <stop offset="55%" stop-color="#fff3b0"/>
+      <stop offset="80%" stop-color="#cf9214"/>
+      <stop offset="100%" stop-color="#945f08"/>
+    </linearGradient>
+
+    <!-- Bright Metallic Gold (Vertical) -->
+    <linearGradient id="goldVertical" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff7c8"/>
+      <stop offset="30%" stop-color="#f9cf4c"/>
+      <stop offset="68%" stop-color="#d49312"/>
+      <stop offset="100%" stop-color="#8e5805"/>
+    </linearGradient>
+
+    <!-- Pillar Cylindrical Gold (Horizontal) -->
+    <linearGradient id="pillarGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5605"/>
+      <stop offset="22%" stop-color="#e9b42c"/>
+      <stop offset="44%" stop-color="#fff6c4"/>
+      <stop offset="62%" stop-color="#f2c138"/>
+      <stop offset="84%" stop-color="#b5770b"/>
+      <stop offset="100%" stop-color="#6e4203"/>
+    </linearGradient>
+
+    <!-- Open Book Left Page Gradient -->
+    <linearGradient id="bookLeft" x1="0%" y1="20%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#fff3b5"/>
+      <stop offset="40%" stop-color="#f8cb46"/>
+      <stop offset="82%" stop-color="#d99a18"/>
+      <stop offset="100%" stop-color="#9e6508"/>
+    </linearGradient>
+
+    <!-- Open Book Right Page Gradient -->
+    <linearGradient id="bookRight" x1="100%" y1="20%" x2="0%" y2="85%">
+      <stop offset="0%" stop-color="#fff7c6"/>
+      <stop offset="35%" stop-color="#fad04e"/>
+      <stop offset="82%" stop-color="#d29214"/>
+      <stop offset="100%" stop-color="#925c07"/>
+    </linearGradient>
+
+    <!-- Veena Main Resonator 3D Sphere -->
+    <radialGradient id="veenaBulb" cx="38%" cy="34%" r="64%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="26%" stop-color="#fce074"/>
+      <stop offset="62%" stop-color="#dea11e"/>
+      <stop offset="88%" stop-color="#9e6208"/>
+      <stop offset="100%" stop-color="#693d03"/>
+    </radialGradient>
+
+    <!-- Veena Secondary Gourd -->
+    <radialGradient id="veenaGourd" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fff8cc"/>
+      <stop offset="35%" stop-color="#f7c844"/>
+      <stop offset="72%" stop-color="#c98512"/>
+      <stop offset="100%" stop-color="#7c4704"/>
+    </radialGradient>
+
+    <!-- Veena Wooden Neck (Warm Copper-Gold) -->
+    <linearGradient id="veenaNeck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe194"/>
+      <stop offset="20%" stop-color="#df9338"/>
+      <stop offset="52%" stop-color="#b85d1a"/>
+      <stop offset="82%" stop-color="#7c3609"/>
+      <stop offset="100%" stop-color="#f3be4e"/>
+    </linearGradient>
+
+    <!-- Laurel Leaf Metallic Gold -->
+    <linearGradient id="laurelGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6be"/>
+      <stop offset="45%" stop-color="#efc036"/>
+      <stop offset="100%" stop-color="#a86e0a"/>
+    </linearGradient>
+
+    <!-- Crisp Inner Shield Clip Path -->
+    <clipPath id="innerShieldClip">
+      <path d="M256,64 C196,98 134,113 80,115 L80,256 C80,378 158,454 256,496 C354,454 432,378 432,256 L432,115 C378,113 316,98 256,64 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ==================== 1. HERALDIC SHIELD BASE ==================== -->
+  <g filter="url(#crestShadow)">
+    <!-- Outer Metallic Gold Shield -->
+    <path d="M256,22 C188,62 114,82 46,84 L46,256 C46,396 138,484 256,536 C374,484 466,396 466,256 L466,84 C398,82 324,62 256,22 Z"
+          fill="url(#goldFrame)" stroke="#6e4403" stroke-width="2.5"/>
+
+    <!-- Beveled Mid Gold Rim -->
+    <path d="M256,34 C191,72 120,90 56,93 L56,256 C56,390 144,474 256,523 C368,474 456,390 456,256 L456,93 C392,90 321,72 256,34 Z"
+          fill="url(#goldBevel)"/>
+
+    <!-- Dark Navy Recessed Trench -->
+    <path d="M256,45 C193,82 126,99 65,102 L65,256 C65,384 150,464 256,510 C362,464 447,384 447,256 L447,102 C386,99 319,82 256,45 Z"
+          fill="#061935"/>
+
+    <!-- Crisp White Pinstripe -->
+    <path d="M256,52 C194,88 129,104 71,107 L71,256 C71,380 153,459 256,504 C359,459 441,380 441,256 L441,107 C383,104 318,88 256,52 Z"
+          fill="none" stroke="#ffffff" stroke-width="3.2" opacity="0.96"/>
+
+    <!-- Thin Inner Gold Pinstripe -->
+    <path d="M256,59 C196,94 132,110 77,112 L77,256 C77,378 156,455 256,498 C356,455 435,378 435,256 L435,112 C380,110 316,94 256,59 Z"
+          fill="url(#navyField)" stroke="url(#goldFrame)" stroke-width="3.2"/>
+
+    <!-- Subtle Satin Highlight & Inner Book Glow -->
+    <g clip-path="url(#innerShieldClip)">
+      <path d="M60,55 L256,55 L256,510 L60,510 Z" fill="#ffffff" opacity="0.035"/>
+      <ellipse cx="256" cy="260" rx="165" ry="150" fill="url(#bookGlow)"/>
+    </g>
+  </g>
+
+  <!-- ==================== 2. SYMMETRICAL GOLDEN LAUREL WREATHS ==================== -->
+  <g id="laurel-wreath" filter="url(#elemShadow)">
+    <!-- Left Laurel Branch -->
+    <g id="laurel-left">
+      <path d="M110,256 C108,342 152,418 242,462" fill="none" stroke="url(#goldVertical)" stroke-width="4" stroke-linecap="round"/>
+      <!-- Leaf Pairs along left curve -->
+      <!-- Tip leaf -->
+      <path d="M110,256 C100,242 104,228 112,222 C119,232 119,245 110,256 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 1 -->
+      <path d="M110,268 C94,258 92,243 99,235 C109,244 114,255 110,268 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M111,270 C126,258 128,244 122,237 C113,245 109,257 111,270 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 2 -->
+      <path d="M113,290 C96,282 92,267 99,258 C110,266 116,278 113,290 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M114,292 C129,280 132,265 125,258 C116,266 112,279 114,292 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 3 -->
+      <path d="M118,313 C100,307 95,292 101,282 C112,290 120,301 118,313 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M119,314 C135,302 138,288 131,280 C121,289 117,301 119,314 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 4 -->
+      <path d="M126,336 C107,332 101,318 106,307 C118,314 127,324 126,336 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M127,337 C143,325 145,310 138,303 C128,312 125,324 127,337 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 5 -->
+      <path d="M137,359 C118,357 110,344 114,332 C127,338 137,347 137,359 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M138,360 C154,347 156,333 148,326 C138,335 135,347 138,360 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 6 -->
+      <path d="M150,381 C131,381 122,370 125,357 C139,362 149,370 150,381 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M151,382 C167,369 168,355 160,348 C150,358 148,370 151,382 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 7 -->
+      <path d="M166,402 C147,404 137,394 140,381 C153,384 164,391 166,402 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M167,403 C182,390 183,376 175,370 C165,379 164,391 167,403 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 8 -->
+      <path d="M184,421 C166,425 155,416 157,404 C170,405 182,411 184,421 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M185,421 C200,409 200,395 192,390 C183,399 182,411 185,421 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 9 -->
+      <path d="M204,438 C187,444 175,436 176,424 C190,424 201,429 204,438 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M205,438 C219,426 219,413 211,408 C202,417 201,428 205,438 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <!-- Pair 10 -->
+      <path d="M225,452 C209,460 198,454 198,443 C211,441 221,444 225,452 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+      <path d="M226,452 C238,441 238,429 230,425 C222,433 222,443 226,452 Z" fill="url(#laurelGold)" stroke="#7c4f05" stroke-width="0.8"/>
+    </g>
+
+    <!-- Right Laurel Branch (Exact Mirror of Left around x=256) -->
+    <g transform="translate(512, 0) scale(-1, 1)">
+      <use href="#laurel-left"/>
+    </g>
+
+    <!-- Bottom Apex Four-Point Gold Star -->
+    <path d="M256,454 L260,464 L270,468 L260,472 L256,482 L252,472 L242,468 L252,464 Z"
+          fill="url(#goldVertical)" stroke="#7a4c04" stroke-width="1"/>
+  </g>
+
+  <!-- ==================== 3. CLASSICAL IONIC GOLDEN PILLAR ==================== -->
+  <g id="golden-pillar" transform="translate(0, 5)" filter="url(#elemShadow)">
+    <!-- Pedestal Bottom Plinth -->
+    <rect x="218" y="422" width="76" height="14" rx="4" fill="url(#pillarGold)" stroke="#704404" stroke-width="1.4"/>
+    <rect x="224" y="411" width="64" height="12" rx="3" fill="url(#pillarGold)" stroke="#704404" stroke-width="1.2"/>
+
+    <!-- Tapered Fluted Column Shaft -->
+    <path d="M234,358 L278,358 L281,412 L231,412 Z" fill="url(#pillarGold)" stroke="#704404" stroke-width="1.5"/>
+    <!-- Vertical Fluting Grooves -->
+    <line x1="244" y1="364" x2="243" y2="407" stroke="#8a5605" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <line x1="256" y1="364" x2="256" y2="407" stroke="#8a5605" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+    <line x1="268" y1="364" x2="269" y2="407" stroke="#8a5605" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <!-- Specular flute highlights -->
+    <line x1="246" y1="364" x2="245" y2="407" stroke="#fff8cc" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+    <line x1="258" y1="364" x2="258" y2="407" stroke="#fff8cc" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Ionic Capital Collar -->
+    <rect x="226" y="348" width="60" height="11" rx="4" fill="url(#pillarGold)" stroke="#704404" stroke-width="1.2"/>
+
+    <!-- Ionic Scrolls / Volutes (Left & Right) -->
+    <path d="M214,335 C214,322 227,318 238,322 L274,322 C285,318 298,322 298,335 C298,348 287,354 276,351 L236,351 C225,354 214,348 214,335 Z"
+          fill="url(#goldVertical)" stroke="#704404" stroke-width="1.6"/>
+    <!-- Left Spiral Scroll -->
+    <circle cx="229" cy="336" r="10.5" fill="url(#veenaGourd)" stroke="#704404" stroke-width="1.3"/>
+    <path d="M229,330 A6,6 0 1,1 224,337 A3.5,3.5 0 1,1 230,336" fill="none" stroke="#7c4c05" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Right Spiral Scroll -->
+    <circle cx="283" cy="336" r="10.5" fill="url(#veenaGourd)" stroke="#704404" stroke-width="1.3"/>
+    <path d="M283,330 A6,6 0 1,0 288,337 A3.5,3.5 0 1,0 282,336" fill="none" stroke="#7c4c05" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Center Abacus Molding -->
+    <rect x="239" y="324" width="34" height="10" rx="3" fill="#fff3b5" opacity="0.6"/>
+  </g>
+
+  <!-- ==================== 4. OPEN GOLDEN BOOK OF WISDOM ==================== -->
+  <g id="golden-book" filter="url(#elemShadow)">
+    <!-- Book Lower Back Cover (Gold-Brown Rim) -->
+    <path d="M126,315 C166,304 216,305 256,322 C296,305 346,304 386,315 L380,322 C342,312 294,313 256,328 C218,313 170,312 132,322 Z"
+          fill="#8c5505" stroke="#573202" stroke-width="1.2"/>
+
+    <!-- Stacked Page Block Under Edges -->
+    <path d="M132,307 C172,296 220,298 256,314 C292,298 340,296 380,307 L384,315 C345,305 296,306 256,321 C216,306 167,305 128,315 Z"
+          fill="url(#goldVertical)" stroke="#7c4d05" stroke-width="1"/>
+
+    <!-- Left Open Page -->
+    <path d="M256,232 C226,214 180,214 152,226 L132,306 C172,294 220,296 256,314 Z"
+          fill="url(#bookLeft)" stroke="#825005" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <!-- Right Open Page -->
+    <path d="M256,232 C286,214 332,214 360,226 L380,306 C340,294 292,296 256,314 Z"
+          fill="url(#bookRight)" stroke="#825005" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <!-- Luminous Top Page Highlights -->
+    <path d="M250,236 C224,221 184,221 159,231 L143,295 C177,286 218,287 250,302 Z"
+          fill="#fff9d6" opacity="0.34"/>
+    <path d="M262,236 C288,221 328,221 353,231 L369,295 C335,286 294,287 262,302 Z"
+          fill="#fff9d6" opacity="0.4"/>
+
+    <!-- Delicate Engraved Wisdom Lines on Both Pages -->
+    <g stroke="#9b6209" stroke-width="1.4" stroke-linecap="round" opacity="0.42">
+      <!-- Left page lines -->
+      <path d="M167,246 C192,238 220,239 242,249" fill="none"/>
+      <path d="M163,261 C190,253 220,254 242,264" fill="none"/>
+      <path d="M159,276 C188,268 220,269 242,279" fill="none"/>
+      <path d="M155,290 C186,282 218,283 242,293" fill="none"/>
+      <!-- Right page lines -->
+      <path d="M270,249 C292,239 320,238 345,246" fill="none"/>
+      <path d="M270,264 C292,254 322,253 349,261" fill="none"/>
+      <path d="M270,279 C292,269 324,268 353,276" fill="none"/>
+      <path d="M270,293 C294,283 326,282 357,290" fill="none"/>
+    </g>
+
+    <!-- Center Spine Crease Shadow & Gold Binding Line -->
+    <path d="M256,232 L256,314" stroke="#7c4a04" stroke-width="2.6"/>
+    <path d="M256,232 L256,314" stroke="#fff3b5" stroke-width="0.9" opacity="0.6"/>
+  </g>
+
+  <!-- ==================== 5. SARASWATI VEENA (DIAGONAL) ==================== -->
+  <g id="saraswati-veena" filter="url(#elemShadow)">
+    <!-- Decorative Delicate Golden Sprig Peeking Behind Upper Neck (matches reference) -->
+    <g fill="url(#laurelGold)" stroke="#754704" stroke-width="0.9">
+      <path d="M250,145 C242,130 245,116 254,108 C261,119 260,133 250,145 Z"/>
+      <path d="M266,134 C258,119 262,105 271,97 C278,108 276,122 266,134 Z"/>
+      <path d="M283,123 C276,110 280,97 288,90 C294,100 292,113 283,123 Z"/>
+    </g>
+
+    <!-- Secondary Small Golden Gourd (Tumbika) tucked below upper neck -->
+    <g>
+      <!-- Connector stem -->
+      <rect x="315" y="114" width="12" height="22" rx="3" transform="rotate(-33 321 125)" fill="url(#goldVertical)" stroke="#704204" stroke-width="1"/>
+      <!-- Small Gourd Sphere -->
+      <circle cx="333" cy="148" r="24" fill="url(#veenaGourd)" stroke="#754604" stroke-width="1.8"/>
+      <ellipse cx="325" cy="139" rx="8" ry="5" transform="rotate(-25 325 139)" fill="#fffbe0" opacity="0.72"/>
+    </g>
+
+    <!-- Rotated Veena Neck, Frets, Strings & Scroll Group -->
+    <g transform="translate(174, 200) rotate(-33)">
+      <!-- Tapered Neck (Dandi) -->
+      <path d="M28,-16 L204,-11 L204,11 L28,16 Z" fill="url(#veenaNeck)" stroke="#683305" stroke-width="1.8"/>
+
+      <!-- Gold Rim Rails on Top & Bottom of Neck -->
+      <path d="M30,-15.5 L204,-11" stroke="#ffe999" stroke-width="2.4" opacity="0.9"/>
+      <path d="M30,15.5 L204,11" stroke="#e4a928" stroke-width="2" opacity="0.9"/>
+
+      <!-- Raised Gold Frets along Neck -->
+      <g stroke="#ffe794" stroke-width="2.1" stroke-linecap="round">
+        <line x1="60" y1="-12" x2="60" y2="12"/>
+        <line x1="74" y1="-11.5" x2="74" y2="11.5"/>
+        <line x1="88" y1="-11" x2="88" y2="11"/>
+        <line x1="102" y1="-10.5" x2="102" y2="10.5"/>
+        <line x1="116" y1="-10" x2="116" y2="10"/>
+        <line x1="130" y1="-9.8" x2="130" y2="9.8"/>
+        <line x1="144" y1="-9.5" x2="144" y2="9.5"/>
+        <line x1="158" y1="-9.2" x2="158" y2="9.2"/>
+        <line x1="172" y1="-9" x2="172" y2="9"/>
+        <line x1="186" y1="-8.8" x2="186" y2="8.8"/>
+      </g>
+
+      <!-- Decorative Curved Yali Scroll / Pegbox at Top-Right -->
+      <path d="M198,-13 C218,-15 242,-16 254,-4 C264,7 262,25 247,30 C235,34 224,25 227,15 C229,9 236,8 240,12 C243,15 241,19 237,19 C244,21 249,14 246,7 C242,-1 226,-2 200,11 Z"
+            fill="url(#goldVertical)" stroke="#6c3f04" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Pegbox tuning knobs -->
+      <circle cx="206" cy="-16" r="4.2" fill="url(#veenaGourd)" stroke="#683c04" stroke-width="1.1"/>
+      <circle cx="220" cy="-16" r="4.2" fill="url(#veenaGourd)" stroke="#683c04" stroke-width="1.1"/>
+      <circle cx="208" cy="14" r="3.8" fill="url(#veenaGourd)" stroke="#683c04" stroke-width="1.1"/>
+      <circle cx="221" cy="14" r="3.8" fill="url(#veenaGourd)" stroke="#683c04" stroke-width="1.1"/>
+
+      <!-- Main Resonator Bowl (Tumba) -->
+      <ellipse cx="0" cy="0" rx="50" ry="45" fill="url(#veenaBulb)" stroke="#754704" stroke-width="2.2"/>
+      <!-- Inner Resonator Rim Ring -->
+      <ellipse cx="0" cy="0" rx="43" ry="38" fill="none" stroke="#fff6c7" stroke-width="1.6" opacity="0.55"/>
+      <!-- Glossy Specular Highlight on Resonator -->
+      <ellipse cx="-16" cy="-17" rx="18" ry="11" transform="rotate(-18 -16 -17)" fill="#ffffff" opacity="0.55"/>
+      <!-- Golden Bridge / Rosette Detail -->
+      <path d="M-12,-10 C-6,-14 6,-14 12,-10 C15,-4 15,4 12,10 C6,14 -6,14 -12,10" fill="none" stroke="#8a5205" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="-4" y="-12" width="7" height="24" rx="3" fill="url(#goldVertical)" stroke="#704204" stroke-width="1.2"/>
+
+      <!-- Four Gleaming Strings spanning Resonator Bridge to Pegbox -->
+      <g stroke="#fff9d6" stroke-width="1.05" opacity="0.88">
+        <line x1="2" y1="-6" x2="205" y2="-5"/>
+        <line x1="2" y1="-2" x2="205" y2="-1.6"/>
+        <line x1="2" y1="2" x2="205" y2="1.6"/>
+        <line x1="2" y1="6" x2="205" y2="5"/>
+      </g>
+    </g>
+  </g>
+</svg>
